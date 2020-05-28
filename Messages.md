@@ -75,3 +75,10 @@ or when more than one suggestions are found:
 	$ ok color.tom
 	Entered command 'color.tom' could not be found, suggested items:
 		color.custom or color.text
+
+Error message when illegal commands are entered:
+
+	$ ok 1list #starts with the number 1
+	Unrecognized command '1list' with illegal characters.
+	$ ok Tëßt #using non-ASCII characters
+	Unrecognized command 'Tëßt' with illegal characters.
