@@ -79,6 +79,11 @@ or when more than one suggestions are found:
 Error message when illegal commands are entered:
 
 	$ ok 1list #starts with the number 1
+	...(the usage screen)...
+
 	Unrecognized command '1list' with illegal characters.
+
 	$ ok Tëßt #using non-ASCII characters
+	...(the usage screen)...
+
 	Unrecognized command 'Tëßt' with illegal characters.
